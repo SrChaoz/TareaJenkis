@@ -9,11 +9,18 @@ public class Calculadora {
     }
 
     public void metodoMalo() {
-        String password = "admin"; // Vulnerabilidad/Code smell: hardcoded password
-        int a = 5;
-        int a = 5; // Error a proposito
-        if(true) {
-            System.out.println("esto siempre se ejecuta");
+        // Vulnerabilidad: Contraseña en texto plano
+        String password = "admin";
+
+        // Code Smell: Variable declarada pero que nunca se usa para nada
+        int variableInutil = 10;
+
+        // Code Smell: Uso de System.out en lugar de un Logger adecuado
+        System.out.println("Iniciando proceso con la clave: " + password);
+
+        // Code Smell: Estructura de control redundante y vacía
+        if (true) {
+            // No hace nada
         }
     }
 
