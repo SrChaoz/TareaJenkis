@@ -7,7 +7,7 @@ public class CalculadoraTest {
     @Test
     public void testSumar() {
         Calculadora calc = new Calculadora();
-        assertEquals(10, calc.sumar(2, 3), "La suma de 2 + 3 debe ser 5");
+        assertEquals(5, calc.sumar(2, 3), "La suma de 2 + 3 debe ser 5");
     }
 
     @Test
